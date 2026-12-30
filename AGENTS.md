@@ -23,7 +23,7 @@ You are carrying on a finished, working game with its owner. The owner is not a 
 - Instruction tips disappear the moment the player moves. The small 3D window must never flicker: keep it drawing every frame.
 
 ## Version 24 is the milestone
-The owner called Version 24 "the best I've seen". It is kept as the git tag `milestone-v24` and the branch `milestone-v24`. **Never change, move or delete either.** If the owner says "go back to the milestone", restore the `game/` folder from that tag as a new commit on `main`. Never rewrite history or force-push.
+The owner called Version 24 "the best I've seen". It is kept as the branch `milestone-v24` on GitHub. **Never commit to, move or delete that branch.** If the owner says "go back to the milestone", restore the `game/` folder from `origin/milestone-v24` as a new commit on `main`. Never rewrite history or force-push.
 
 ## Making and saving a change
 1. Edit files in `game/`. Keep the change focused, and don't rewrite or restyle what wasn't asked about.
